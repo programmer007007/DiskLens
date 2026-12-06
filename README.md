@@ -3,9 +3,7 @@
 A fast Windows disk-usage analyser (C# / .NET 9 WinForms) in the style of WinDirStat, with AI explanations, live "is it in use?" detection, and deletion that only a human can do, with a typed confirmation.
 
 ## Download
-Get the latest version from **[Releases](https://github.com/programmer007007/DiskLens/releases/latest)**:
-- `DiskLens-Setup-x.y.z.exe`: the installer (recommended).
-- `DiskLens-x.y.z-portable-win-x64.zip`: no install needed; unzip and run `DiskLens.exe`.
+Download **`DiskLens-Setup-x.y.z.exe`** from **[Releases](https://github.com/programmer007007/DiskLens/releases/latest)**, run it, and follow the installer. Uninstall any time from Settings › Apps.
 
 Requirements: Windows 10 (1809+) or Windows 11, x64. No .NET installation is needed because the runtime is bundled.
 The builds are not code-signed yet, so Windows SmartScreen may say "Windows protected your PC". Click **More info › Run anyway**.
