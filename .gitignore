@@ -1,0 +1,19 @@
+# build output
+bin/
+obj/
+dist/
+publish/
+*.user
+.vs/
+
+# runtime data – never commit (saved scans list every file name on the scanned drives)
+cache/
+*.dlc
+last.txt
+settings.json
+
+# secrets, just in case
+.env
+.env.*
+*.pfx
+*.key
